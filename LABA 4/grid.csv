@@ -1,0 +1,15 @@
+model,solver,eta,alpha,train,val
+Perceptron,sgd,0.001,0.0001,0.9975,0.99
+Perceptron,sgd,0.001,0.01,0.99125,0.97
+Perceptron,sgd,0.01,0.0001,1.0,0.99
+Perceptron,sgd,0.01,0.01,1.0,0.995
+Perceptron,sgd,0.1,0.0001,1.0,0.98
+Perceptron,sgd,0.1,0.01,0.94875,0.93
+MLP,adam,0.001,0.0001,1.0,0.975
+MLP,adam,0.001,0.01,1.0,0.975
+MLP,adam,0.01,0.0001,1.0,0.975
+MLP,adam,0.01,0.01,1.0,0.975
+MLP,sgd,0.001,0.0001,0.995,0.98
+MLP,sgd,0.001,0.01,0.995,0.98
+MLP,sgd,0.01,0.0001,1.0,0.98
+MLP,sgd,0.01,0.01,1.0,0.98
